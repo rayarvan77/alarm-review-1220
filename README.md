@@ -1,8 +1,8 @@
 # Funniest One-Line Alarm Clock Review
 
 ![make.fun](https://make.fun/badge/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5.svg)
-![submissions](https://make.fun/badge/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5/submissions.svg)
-![score](https://make.fun/badge/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5/score.svg)
+[![rank](https://make.fun/badge/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5/rayarvan77/alarm-review-1220/rank.svg)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5/leaderboard)
+[![reward](https://make.fun/badge/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5/rayarvan77/alarm-review-1220/reward.svg)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5)
 
 Entry for the bounty at [make.fun](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5).
 
